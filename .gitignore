@@ -1,0 +1,44 @@
+# Ott-Bot .gitignore
+
+# Sensitive data
+data/cookies.txt
+data/*.wvd
+data/*.prd
+sessions/
+
+# Downloads
+Downloads/
+*.mp4
+*.mkv
+*.m4a
+*.mpd
+
+# Logs
+*.log
+ott-bot.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp files
+debug_*.mpd
+encrypted_*
+decrypted_*
+output_*
